@@ -1,0 +1,2 @@
+{"data":{"win":{"user":"finance.admin","logonType":10,"authenticationPackage":"NTLM"},"srcip":"185.220.101.45"},"rule":{"frequency":8}}
+{"data":{"win":{"user":"DC01$","logonType":3,"authenticationPackage":"Kerberos"},"srcip":"10.0.0.5"},"rule":{"frequency":20}}

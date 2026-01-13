@@ -1,0 +1,3 @@
+INTERNAL_IP_PREFIXES = ("10.", "192.168.", "172.16.")
+SERVICE_ACCOUNTS = ["svc_backup", "svc_monitor"]
+MAX_RETRY_ATTEMPTS = 3
